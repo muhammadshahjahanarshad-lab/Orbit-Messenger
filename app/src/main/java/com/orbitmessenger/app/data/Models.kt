@@ -6,13 +6,15 @@ data class Conversation(
     val message: String,
     val time: String,
     val unread: Int = 0,
-    val online: Boolean = false
+    val online: Boolean = false,
+    val peerId: String = "",
+    val updatedAtMillis: Long = 0
 )
 
 data class ChatMessage(
     val id: String,
     val text: String,
-    val sentByMe: Boolean,
+    val senderId: String,
     val time: String
 )
 
